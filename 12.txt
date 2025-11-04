@@ -1,0 +1,22 @@
+//multi inheritence
+#include<iostream>
+using namespace std;
+class Mammal
+{
+	public:  Mammal()
+	{
+		cout<<"Mammals can give direct birth"<<endl;
+	}
+};
+class WingedAnimal{
+	public:
+		WingedAnimal(){
+			cout<<"Winged animal can flap"<<endl;
+		}
+};
+
+int main()
+{
+    WingedAnimal b1;
+	return 0;
+}
